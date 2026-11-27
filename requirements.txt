@@ -1,0 +1,14 @@
+# Core LangChain packages
+langchain
+langchain-core
+
+# LLM providers used in this session
+langchain-google-genai
+
+# Environment variables & schema validation
+python-dotenv
+pydantic
+
+# Chain visualization (required for chain.get_graph().print_ascii())
+grandalf
+
